@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Scottsdale Air Concept Demo · AZ Botsmith Pitch Prototype</title>
+  <meta name="description" content="Unaffiliated AZ Botsmith concept demo of a customer app for Scottsdale Air. Sample data only. Not an official Scottsdale Air app.">
+  <meta name="theme-color" content="#063a7b">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Scottsdale Air Demo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to app content</a>
+  <div class="ribbon" role="note">CONCEPT DEMO BY AZ BOTSMITH · UNAFFILIATED PITCH PROTOTYPE</div>
+
+  <div class="showcase">
+    <div class="stage">
+      <div class="phone" id="phone">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="app">
+          <header class="app-header">
+            <img src="logo.png" width="118" height="25" alt="Scottsdale Air logo, used only in this unaffiliated concept demo">
+            <div class="header-meta">
+              <span class="header-kicker">The White Glove Difference</span>
+              <span class="header-sample">Sample Homeowner — Scottsdale, AZ</span>
+            </div>
+          </header>
+
+          <main class="screens" id="main">
+            <section class="screen" id="panel-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+              <p class="eyebrow">Home</p>
+              <h1>Your comfort, on your phone</h1>
+              <p class="lede">Example home screen for a Scottsdale Air customer. All equipment and reminder details below are sample data.</p>
+
+              <article class="card hero-card" aria-labelledby="heat-title">
+                <p class="eyebrow">Arizona Heat Readiness</p>
+                <h2 id="heat-title">Preseason status: on track</h2>
+                <p>Late December is the quiet window before Valley summer. This sample card shows filter life and the next cooling tune-up in one place, so a homeowner is not hunting for a portal in July.</p>
+                <div class="ready-row">
+                  <div>
+                    <div class="ready-stat" id="heat-score">On track</div>
+                    <div class="ready-label">Sample readiness · not a live system reading</div>
+                  </div>
+                  <span class="chip chip-gold">Example data</span>
+                </div>
+              </article>
+
+              <article class="card" aria-labelledby="filter-title">
+                <div class="filter-top">
+                  <div>
+                    <p class="eyebrow">Air Filter Life Tracker</p>
+                    <h2 id="filter-title">Filter life remaining</h2>
+                  </div>
+                  <div class="filter-pct" id="filter-pct" aria-hidden="true">68%</div>
+                </div>
+                <div class="meter" id="filter-meter" role="progressbar" aria-labelledby="filter-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="68" aria-valuetext="68 percent filter life remaining, sample data">
+                  <span id="filter-bar"></span>
+                </div>
+                <ul class="meta-list">
+                  <li><span>Saved filter size</span><strong>20×25×4 MERV 11</strong></li>
+                  <li><span>Last changed</span><strong id="filter-changed">Oct 18, 2026 · sample</strong></li>
+                  <li><span>Status</span><strong id="filter-status">Replace soon · sample</strong></li>
+                </ul>
+                <div class="btn-row">
+                  <button class="btn btn-primary" type="button" id="filter-reset">I Changed My Filter</button>
+                </div>
+                <p class="note" id="filter-live" role="status">Sample tracker. Resetting it only updates this demo on this device.</p>
+              </article>
+
+              <article class="card" aria-labelledby="tune-title">
+                <p class="eyebrow">Next seasonal tune-up</p>
+                <h2 id="tune-title">Spring cooling tune-up</h2>
+                <ul class="meta-list">
+                  <li><span>Sample reminder</span><strong>March 2027</strong></li>
+                  <li><span>Plan reference</span><strong>S.A.F.E. Club · annual A/C & furnace tune-ups</strong></li>
+                  <li><span>Visit type</span><strong>Annual A/C and furnace tune-up and cleaning</strong></li>
+                </ul>
+                <p class="note">Scottsdale Air’s published S.A.F.E. Club includes annual A/C and furnace tune-ups and cleanings. This date is example data.</p>
+                <div class="btn-row">
+                  <button class="btn btn-navy" type="button" data-goto="book" data-issue="tune">Book the spring tune-up</button>
+                </div>
+              </article>
+
+              <button class="btn btn-emergency" type="button" id="emergency-btn">24/7 Emergency AC Help</button>
+              <p class="note">Demo button. It does not place a call or send a dispatch.</p>
+            </section>
+
+            <section class="screen" id="panel-book" role="tabpanel" aria-labelledby="tab-book" tabindex="0" hidden>
+              <p class="eyebrow">Book</p>
+              <h1>Request a visit</h1>
+              <p class="lede">Client-side demo booking. Nothing is sent to Scottsdale Air or to a dispatcher.</p>
+
+              <form id="book-form" class="card" novalidate>
+                <fieldset>
+                  <legend>What do you need?</legend>
+                  <div class="choices">
+                    <label class="choice"><input type="radio" name="issue" value="AC Not Cooling"> AC Not Cooling</label>
+                    <label class="choice"><input type="radio" name="issue" value="Seasonal Tune-Up"> Seasonal Tune-Up</label>
+                    <label class="choice"><input type="radio" name="issue" value="New System Estimate"> New System Estimate</label>
+                    <label class="choice"><input type="radio" name="issue" value="Air Quality"> Air Quality</label>
+                  </div>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Preferred arrival window</legend>
+                  <div class="choices">
+                    <label class="choice"><input type="radio" name="window" value="Morning · 8–11 AM"> Morning · 8–11 AM</label>
+                    <label class="choice"><input type="radio" name="window" value="Midday · 11 AM–2 PM"> Midday · 11 AM–2 PM</label>
+                    <label class="choice"><input type="radio" name="window" value="Afternoon · 2–5 PM"> Afternoon · 2–5 PM</label>
+                  </div>
+                </fieldset>
+
+                <div class="field">
+                  <label for="book-name">Name on the sample request</label>
+                  <input id="book-name" name="name" type="text" autocomplete="name" value="Sample Homeowner — Scottsdale, AZ">
+                </div>
+
+                <p class="error" id="book-error" role="alert" hidden></p>
+                <div class="btn-row">
+                  <button class="btn btn-primary" type="submit">Send demo request</button>
+                </div>
+                <p class="note">Example data only. Submitting shows a confirmation on this screen and does not contact anyone.</p>
+              </form>
+
+              <div class="confirm" id="book-confirm" hidden tabindex="-1">
+                <p class="eyebrow">Demo confirmation</p>
+                <h2>Request saved in this demo</h2>
+                <p>No live dispatch is sent. This confirmation is only a prototype of what a customer would see after booking.</p>
+                <dl>
+                  <div><dt>Service</dt><dd id="confirm-issue"></dd></div>
+                  <div><dt>Arrival window</dt><dd id="confirm-window"></dd></div>
+                  <div><dt>Homeowner</dt><dd id="confirm-name"></dd></div>
+                  <div><dt>Reference</dt><dd>DEMO-NOT-SENT</dd></div>
+                </dl>
+                <div class="btn-row">
+                  <button class="btn btn-ghost" type="button" id="book-again">Book another demo visit</button>
+                </div>
+              </div>
+            </section>
+
+            <section class="screen" id="panel-unit" role="tabpanel" aria-labelledby="tab-unit" tabindex="0" hidden>
+              <p class="eyebrow">My Unit</p>
+              <h1>Equipment passport</h1>
+              <p class="lede">Sample Homeowner — Scottsdale, AZ. This passport is example data for the pitch, not a customer record.</p>
+
+              <article class="card" aria-labelledby="unit-title">
+                <div class="passport-head">
+                  <div>
+                    <p class="eyebrow">Example system</p>
+                    <h2 id="unit-title">Example AC system</h2>
+                  </div>
+                  <span class="chip">Example data</span>
+                </div>
+                <ul class="meta-list">
+                  <li><span>Equipment</span><strong>Example AC system</strong></li>
+                  <li><span>Install date</span><strong>Sample · Apr 14, 2021</strong></li>
+                  <li><span>Warranty status</span><strong>Sample · registered, demo only</strong></li>
+                  <li><span>Filter size</span><strong>20×25×4 MERV 11</strong></li>
+                  <li><span>Thermostat notes</span><strong>Sample · existing thermostat, no add-on hardware</strong></li>
+                  <li><span>Location</span><strong>Sample Homeowner — Scottsdale, AZ</strong></li>
+                </ul>
+                <p class="note">The equipment, dates, and warranty line here are invented sample details, not a real installation record.</p>
+              </article>
+
+              <article class="card" aria-labelledby="history-title">
+                <p class="eyebrow">Recent service history</p>
+                <h2 id="history-title">Sample visit log</h2>
+                <ul class="history">
+                  <li>
+                    <strong>Fall heating tune-up · sample</strong>
+                    <span>Oct 18, 2026 · filter checked, 20×25×4 MERV 11 noted · example data</span>
+                  </li>
+                  <li>
+                    <strong>Spring cooling tune-up · sample</strong>
+                    <span>Mar 22, 2026 · seasonal inspection · example data</span>
+                  </li>
+                  <li>
+                    <strong>AC not cooling visit · sample</strong>
+                    <span>Jul 9, 2025 · capacitor noted on sample ticket · example data</span>
+                  </li>
+                </ul>
+              </article>
+            </section>
+
+            <section class="screen" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" tabindex="0" hidden>
+              <p class="eyebrow">Plan</p>
+              <h1>S.A.F.E. Club</h1>
+              <p class="lede">Maintenance club preview using S.A.F.E. Club benefits published on scottsdaleair.com. Membership status below is sample data.</p>
+
+              <article class="card" aria-labelledby="plan-title">
+                <div class="passport-head">
+                  <div>
+                    <p class="eyebrow">Maintenance plan</p>
+                    <h2 id="plan-title">S.A.F.E. Club</h2>
+                  </div>
+                  <span class="chip chip-ok">Sample member</span>
+                </div>
+                
+                <ul class="perks">
+                  <li>Annual A/C and furnace tune-up and cleaning</li>
+                  <li>Priority scheduling and installation</li>
+                  <li>Guaranteed 24-hour repair response, or up to a $500 credit</li>
+                  <li>15% off repairs, parts and accessories</li>
+                  <li>Parts and labor on repairs covered for the life of the system</li>
+                  <li>Member fees can be applied toward qualifying home upgrades</li>
+                </ul>
+                <p class="note">Benefit wording is taken from Scottsdale Air’s public membership page. This screen does not enroll anyone.</p>
+              </article>
+
+              <article class="card" aria-labelledby="share-title">
+                <p class="eyebrow">Referral and review</p>
+                <h2 id="share-title">Quick share preview</h2>
+                <p class="lede">A customer-app shortcut back to Scottsdale Air’s public website. Preview only — nothing is posted.</p>
+                <div class="preview-link">
+                  <strong>Review link preview</strong><br>
+                  <a href="https://scottsdaleair.com/" rel="noopener noreferrer">scottsdaleair.com</a>
+                  · public website
+                </div>
+                <div class="preview-link" id="referral-preview">
+                  <strong>Referral preview</strong><br>
+                  “Our AC is handled by Scottsdale Air. The White Glove Difference since 1947.” Sample message — not sent.
+                </div>
+                <div class="btn-row">
+                  <button class="btn btn-ghost" type="button" id="copy-referral">Show referral preview</button>
+                </div>
+                <p class="note" id="referral-status" role="status"></p>
+              </article>
+            </section>
+          </main>
+
+          <nav class="bottom-nav" role="tablist" aria-label="App sections">
+            <button class="tab" type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></svg>
+              Home
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-book" aria-controls="panel-book" aria-selected="false" tabindex="-1" data-tab="book">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+              Book
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-unit" aria-controls="panel-unit" aria-selected="false" tabindex="-1" data-tab="unit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+              My Unit
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1" data-tab="plan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 4 7v6c0 5 3.4 7.7 8 9 4.6-1.3 8-4 8-9V7l-8-4z"/></svg>
+              Plan
+            </button>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <aside class="pitch" aria-labelledby="pitch-title">
+      <div class="pitch-brand">
+        <span class="botsmith">AZ BOTSMITH · MESA, AZ</span>
+        <span class="chip chip-gold">Pitch notes</span>
+      </div>
+      <h1 id="pitch-title">AZ Botsmith Pitch Notes</h1>
+      <p class="sub">A customer app concept tailored to Scottsdale Air — serving Scottsdale and the Phoenix Valley since 1947 with its White Glove Techs — without asking homeowners to buy a proprietary thermostat. This prototype is unaffiliated with Scottsdale Air.</p>
+
+      <div class="compare">
+        <article>
+          <h2>Big Valley brands and thermostat apps</h2>
+          <ul>
+            <li>Big Valley names such as Semper Fi, Goettl, and AirZona compete for the same Scottsdale and the East Valley homeowner, so staying on the customer’s home screen matters.</li>
+            <li>White-label apps such as Nuve and SmartAC.com branded listings are tied to a hardware platform.</li>
+            <li>The customer relationship sits inside someone else’s thermostat or sensor app.</li>
+            <li>A homeowner without that device never gets the branded home-screen shortcut.</li>
+          </ul>
+        </article>
+        <article class="win">
+          <h2>This AZ Botsmith concept</h2>
+          <ul>
+            <li>Zero proprietary thermostat hardware lock-in. It uses the phone the customer already has.</li>
+            <li>Works on iPhone and Android via Add to Home Screen — one installable web app, no app-store build required to start.</li>
+            <li>Built toward WCAG 2.1 AA: labeled controls, keyboard tabs, visible focus, and color pairs checked for AA contrast.</li>
+            <li>Filter resets, tune-up reminders, and booking keep the contractor on the home screen between visits.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="points">
+        <article>
+          <h2>No hardware lock-in</h2>
+          <p>Filter size, equipment passport, and reminders live in the app. No Nuve-style thermostat or sensor rental is required for the customer to use it.</p>
+        </article>
+        <article>
+          <h2>Home Screen install</h2>
+          <p>A web app manifest and service worker make this prototype installable. Same link works on iPhone and Android.</p>
+        </article>
+        <article>
+          <h2>Accessible by design</h2>
+          <p>Bottom tabs are real tabs, the filter meter is announced, and emergency and booking actions are large, labeled buttons.</p>
+        </article>
+        <article>
+          <h2>Retention between calls</h2>
+          <p>The filter tracker, spring tune-up card, S.A.F.E. Club details, and a booking flow give a reason to open the app before the next breakdown.</p>
+        </article>
+      </div>
+
+      <p class="pitch-foot">Brand cues from scottsdaleair.com: blue #2f81d6 (--primary-blue), dark blue #063a7b (--accent-blue-dark), red #e70023 (--primary-red), “The White Glove Difference”. Scottsdale Air lists its address at 7701 E Gray Rd #107 in Scottsdale and says it has served Scottsdale and the Phoenix Valley since 1947. Sample data is labeled. Nothing is dispatched. azbotsmith.com · Mesa, AZ.</p>
+    </aside>
+  </div>
+
+  <div class="dialog-backdrop" id="emergency-dialog" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="emergency-title" aria-describedby="emergency-desc">
+      <h2 id="emergency-title">24/7 Emergency AC Help</h2>
+      <p id="emergency-desc">This is a concept demo. No call is placed and no technician is dispatched.</p>
+      <p>Scottsdale Air advertises 24/7/365 live answering. Call:</p>
+      <p class="phone-line"><a href="tel:4809457200">(480) 945-7200</a></p>
+      <p class="note">Shown as the number listed on scottsdaleair.com. The demo does not dial it.</p>
+      <div class="btn-row">
+        <button class="btn btn-navy" type="button" id="emergency-close">Close demo notice</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

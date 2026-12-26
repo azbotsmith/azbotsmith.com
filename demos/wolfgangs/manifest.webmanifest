@@ -1,0 +1,26 @@
+{
+  "name": "Wolfgangs Cooling, Heating & Plumbing Concept Demo by AZ Botsmith",
+  "short_name": "Wolfgangs Demo",
+  "description": "Unaffiliated AZ Botsmith pitch prototype of a customer app concept for Wolfgangs Cooling, Heating & Plumbing. Not an official Wolfgangs Cooling, Heating & Plumbing app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2d5c",
+  "theme_color": "#18478b",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Collins Comfort Masters Concept Demo by AZ Botsmith",
+  "short_name": "Collins Demo",
+  "description": "Unaffiliated AZ Botsmith pitch prototype of a customer app concept for Collins Comfort Masters. Not an official Collins Comfort Masters app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141213",
+  "theme_color": "#231f20",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

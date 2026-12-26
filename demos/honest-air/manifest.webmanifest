@@ -1,0 +1,26 @@
+{
+  "name": "Honest Air Conditioning Concept Demo by AZ Botsmith",
+  "short_name": "Honest Air Demo",
+  "description": "Unaffiliated AZ Botsmith pitch prototype of a customer app concept for Honest Air Conditioning. Not an official Honest Air Conditioning app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#003472",
+  "theme_color": "#015c9a",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
