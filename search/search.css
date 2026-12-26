@@ -1,0 +1,66 @@
+/* AZ Botsmith search page. Uses the site's warm stone, charcoal and ember palette from site.css. */
+.srch { padding-top: 1.25rem; }
+.s-noscript { padding: .75rem 1rem; background: var(--surface2); border-left: 4px solid var(--ember); border-radius: 4px; }
+.s-label { display: block; font-weight: 700; margin: 0 0 .4rem; }
+.s-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: stretch; }
+.s-row input[type="search"] {
+  flex: 1 1 16rem; min-width: 0; width: auto; font: inherit; font-size: 1.1rem; color: var(--text);
+  background: var(--surface); border: 2px solid #8a7a6a; border-radius: 8px; padding: .6rem .8rem; min-height: 3rem;
+}
+.s-row input[type="search"]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.s-row .btn, .s-more { font: inherit; font-weight: 800; cursor: pointer; min-height: 3rem; padding: .6rem 1.3rem; }
+.s-row .btn[hidden], .s-more[hidden] { display: none; }
+.s-go:focus-visible, .s-clear:focus-visible, .s-more:focus-visible, .s-pills button:focus-visible, .s-examples button:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 3px;
+}
+.s-help { margin: .7rem 0 0; color: var(--muted); font-size: .95rem; }
+
+.s-examples { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; margin: .9rem 0 1.1rem; }
+.s-ex-label { font-weight: 700; }
+.s-examples ul { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.s-examples button {
+  font: inherit; color: var(--accent); background: var(--surface); border: 1px dashed var(--accent); border-radius: 999px;
+  padding: .2rem .75rem; cursor: pointer; min-height: 2.25rem;
+}
+.s-examples button:hover { background: var(--surface2); color: var(--accent-dark); }
+
+.s-controls { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .75rem 0; }
+.s-pills { display: flex; flex-wrap: wrap; gap: .45rem; }
+.s-pills button {
+  font: inherit; font-weight: 700; color: var(--text); background: var(--surface); border: 2px solid var(--line);
+  border-radius: 999px; padding: .3rem .85rem; cursor: pointer; min-height: 2.5rem;
+}
+.s-pills button:hover { border-color: var(--ember); }
+.s-pills button[aria-pressed="true"] { background: var(--hdr-bg); border-color: var(--hdr-bg); color: var(--hdr-text); box-shadow: inset 0 -3px 0 var(--ember); }
+.s-pills button .n { font-weight: 500; opacity: .85; }
+
+.s-status { margin: 1.1rem 0 .4rem; color: var(--muted); font-weight: 600; }
+.s-results { list-style: none; margin: 0; padding: 0; }
+.s-card { border-bottom: 1px solid var(--line); padding: .95rem .1rem 1.05rem; }
+.s-badge {
+  display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink); background: var(--ember); border-radius: 4px;
+  padding: .05rem .5rem; margin: 0 0 .3rem;
+}
+.s-badge[data-d="services"] { background: var(--hdr-bg); color: var(--spark); }
+.s-badge[data-d="guides"] { background: var(--surface2); color: var(--text); border: 1px solid var(--line); }
+.s-badge[data-d="reports"] { background: #f6d7bf; color: var(--accent-dark); }
+.s-badge[data-d="zombielaws"] { background: var(--accent); color: #fff; }
+.s-card h3 { margin: .1rem 0 .25rem; font-size: 1.2rem; line-height: 1.3; overflow-wrap: anywhere; }
+.s-card h3 a { color: var(--text); text-decoration-color: var(--accent); }
+.s-card h3 a:hover { color: var(--accent-dark); }
+.s-card h3 mark { background: #ffd9b8; }
+.s-snip { margin: .3rem 0 .4rem; }
+.s-links { margin: .15rem 0 0; font-size: .98rem; }
+.s-more-wrap { text-align: center; margin: 1.1rem 0; }
+.s-empty { padding: 1rem 1.1rem; margin: .5rem 0; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--ember); border-radius: 8px; }
+.s-about { margin-top: 2.25rem; border-top: 3px solid var(--ember); padding-top: 1.1rem; }
+.s-about h2 { font-size: 1.35rem; }
+.s-about ul { padding-left: 1.2rem; }
+.s-about li { margin: .25rem 0; }
+mark { background: #ffe2c7; color: inherit; padding: 0 .05em; border-radius: 2px; }
+[id]:target { scroll-margin-top: 1.5rem; }
+@media (max-width: 30rem) {
+  .s-row input[type="search"] { flex: 1 1 100%; }
+  .s-row .s-go, .s-row .s-clear { flex: 1 1 0; }
+}

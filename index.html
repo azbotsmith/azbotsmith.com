@@ -79,6 +79,7 @@
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="accessibility.html">Accessibility</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="search.html">Search</a></li>
         </ul>
         <details class="nav-mobile">
           <summary>Menu</summary>
@@ -89,6 +90,7 @@
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="accessibility.html">Accessibility</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="search.html">Search</a></li>
           </ul>
         </details>
       </nav>
@@ -846,7 +848,7 @@
         <p>We also build websites, make custom AI tools for everyday work, and do fact-checked research, with every fact checked against original sources.</p>
         <p>We also set up AI helpers that answer phone and text questions when your team is busy, and catch inquiries so they reach the right person. They draft polite replies to reviews and follow-up messages. <strong>You approve every review reply and follow-up message.</strong> Calls and bookings follow rules you set. Questions that need a person go to a person.</p>
         <p>We check websites for accessibility problems and turn picture-only pages and documents into real text that every customer, and every screen reader, can read. Then we re-check each month and send you a short note on what changed.</p>
-        <div class="card" style="margin-top:1.5rem">
+        <div class="card" style="margin-top:1.5rem" id="home-websites">
           <h3>Websites</h3>
           <p>Accessible websites, built and set up in your own accounts.</p>
           <p><a class="price price-link" href="contact.html" aria-label="Request a quote for a website">Request a quote</a></p>
@@ -872,14 +874,14 @@
         <h2 id="demo">Live Before &amp; After demo</h2>
         <p>See the difference for yourself. Sunburst Cooling &amp; Heating is a fictional Mesa HVAC company we built twice: once as a typical small-business website, and once rebuilt by AZ Botsmith. Scores are from the free <a href="https://github.com/azbotsmith/hygiene-scanner">Website Hygiene Scanner</a>.</p>
         <div class="grid two">
-          <div class="card">
+          <div class="card" id="home-before-typical-small-business-site">
             <img class="site-preview" src="assets/previews/before.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of the Before demo">
             <h3>Before: typical small-business site</h3>
             <p class="meta"><strong>WCAG 29/100 &middot; AEO 25/100</strong></p>
             <p>Picture-only pricing flyer with no alt text, missing page language and headings, unlabeled form fields, low contrast, broken mobile layout, no Schema or llms.txt, and robots.txt blocking crawlers.</p>
             <p><a href="https://before.azbotsmith.com/">Open Before demo</a></p>
           </div>
-          <div class="card">
+          <div class="card" id="home-after-rebuilt-by-az-botsmith">
             <img class="site-preview" src="assets/previews/after.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of the After demo">
             <h3>After: rebuilt by AZ Botsmith</h3>
             <p class="meta"><strong>WCAG 100/100 &middot; AEO 100/100</strong></p>
@@ -894,42 +896,42 @@
         <h2 id="recent">Things we&rsquo;ve built</h2>
         <p>Websites, apps and public-records projects built by AZ Botsmith, including our own public-records maps, trackers and directories. They show how we build, source and check our work.</p>
         <div class="grid three">
-          <div class="card">
+          <div class="card" id="home-dangerous-munitions-near-me">
             <img class="site-preview" src="assets/previews/dangerousmunitionsnearme.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Dangerous Munitions Near Me">
             <h3><a href="https://dangerousmunitionsnearme.com">Dangerous Munitions Near Me</a></h3>
             <p>A free, sourced public map of documented military, industrial, chemical, nuclear and historical environmental hazards, which people can search by ZIP code, city or town. It brings together records that agencies such as the EPA, USGS, the U.S. Army Corps of Engineers and the Department of Defense publish separately, so people can see what has been documented near them. It was built with AI tools, and its sites carry verification labels, with most in the first cut labeled partly verified.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-zombielaws-org">
             <img class="site-preview" src="assets/previews/zombielaws.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of ZombieLaws.org">
             <h3><a href="https://zombielaws.org/">ZombieLaws.org</a></h3>
             <p>A public record of state laws that courts struck down, blocked or held unconstitutional, tracking the difference between written law and enforceable law across all 50 states. It tracks 282 sourced records across 25 states, each linked to the court opinion and statute text, and marked preliminary while state-by-state legal review continues. A record that cannot be tied to an opened court opinion or order is not published.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-buried-risk-reports">
             <img class="site-preview" src="assets/previews/buriedriskreports.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Buried Risk Reports">
             <h3><a href="https://buriedriskreports.com/">Buried Risk Reports</a></h3>
             <p>A licensed data file of munitions and buried-hazard sites from U.S., Canadian and European public records, compiled for environmental-risk data firms, Phase I ESA consultants, insurers and lenders. Each record keeps its official ID, its source, and a note when the official location is missing or wrong, so published location problems are visible rather than hidden. Coordinates are not guessed and are not moved to fill a map.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-desert-sunlight-project">
             <img class="site-preview" src="assets/previews/desertsunlightproject.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Desert Sunlight Project">
             <h3><a href="https://desertsunlightproject.org/">Desert Sunlight Project</a></h3>
             <p>A public-records research umbrella bringing together buried-hazard maps and struck-down state law trackers under one primary-source method: public-records maps and trackers, each entry linked to an official government document with its verification status clearly labeled.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-offshoringsucks-com">
             <img class="site-preview" src="assets/previews/offshoringsucks.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of OffshoringSucks.com">
             <h3><a href="https://offshoringsucks.com/">OffshoringSucks.com</a></h3>
             <p>A public tracker of U.S. corporate layoffs, offshoring and foreign-worker filings, built from primary state WARN notices, SEC filings and Department of Labor records.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-keep-it-local-usa">
             <img class="site-preview" src="assets/previews/keepitlocalusa.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Keep It Local USA">
             <h3><a href="https://keepitlocalusa.org/">Keep It Local USA</a></h3>
             <p>A directory of U.S.-based alternatives for customer support, banking, telecom and software, sharing the same primary-source company dataset so people can compare where their money goes.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-tankerops">
             <img class="site-preview" src="assets/previews/tankerops.jpg" width="640" height="400" loading="lazy" alt="Preview of the TankerOps dispatch and yard-timestamp web app">
             <h3>TankerOps</h3>
             <p>A custom phone-friendly dispatch and operations web app built for a dairy milk-hauling tanker fleet. It covers driver rosters, license and CDL physical expiration alerts, truck and tanker equipment tracking, and issue reporting.</p>
           </div>
-          <div class="card">
+          <div class="card" id="home-inspector-botsmith">
             <img class="site-preview" src="assets/previews/inspector-botsmith.jpg" width="640" height="400" loading="lazy" alt="Preview of the Inspector Botsmith website scan web app">
             <h3>Inspector Botsmith</h3>
             <p>A custom website audit and scanner web app built by AZ Botsmith. It scans a business&rsquo;s website for both Accessibility (WCAG) and Answer Engine Readiness (AEO), scoring both from 0 to 100. It checks crawlability, page titles, meta descriptions, headings, JSON-LD schema, sitemaps, and /llms.txt. It produces a client-facing web report and a downloadable PDF with concrete priority fixes showing the exact issues found on each page.</p>
@@ -941,19 +943,19 @@
       <div class="wrap">
         <h2 id="tools">Free tools, apps &amp; directories</h2>
         <div class="grid three">
-          <div class="card">
+          <div class="card" id="home-window-watch">
             <img class="site-preview" src="assets/previews/windowwatch.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Window Watch">
             <h3>Window Watch</h3>
             <p>An app that shows when your cruise line opens and closes booking for excursions, dining, spa and shows, so you can add the dates to your calendar.</p>
             <p><a href="https://windowwatch.app/">Open Window Watch</a></p>
           </div>
-          <div class="card">
+          <div class="card" id="home-website-hygiene-scanner-free-on-github">
             <img class="site-preview" src="assets/previews/hygiene-scanner.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of the Website Hygiene Scanner GitHub page">
             <h3>Website Hygiene Scanner <span class="meta">(Free on GitHub)</span></h3>
             <p>A free, open-source Python command-line tool that checks any webpage for WCAG accessibility basics and AEO machine-readability.</p>
             <p><a href="https://github.com/azbotsmith/hygiene-scanner">Download on GitHub</a></p>
           </div>
-          <div class="card">
+          <div class="card" id="home-water-haulers-near-me">
             <img class="site-preview" src="assets/previews/waterhaulersnearme.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Homepage preview of Water Haulers Near Me">
             <h3>Water Haulers Near Me</h3>
             <p>A free, plain-English directory of Arizona bulk water delivery haulers for cisterns, storage tanks, pools, job sites and ranches, now signing up its first haulers — every listing is confirmed by phone before it goes live.</p>
