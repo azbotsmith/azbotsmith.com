@@ -1,0 +1,26 @@
+{
+  "name": "Champion Air Concept Demo by AZ Botsmith",
+  "short_name": "Champion Demo",
+  "description": "Unaffiliated AZ Botsmith pitch prototype of a customer app concept for Champion Air. Not an official Champion Air app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1a2e",
+  "theme_color": "#1a2d4e",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
