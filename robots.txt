@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /demos/
+Allow: /demos/sunburst/
 
 Sitemap: https://azbotsmith.com/sitemap.xml

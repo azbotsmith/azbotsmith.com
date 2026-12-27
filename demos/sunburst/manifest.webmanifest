@@ -1,0 +1,16 @@
+{
+  "name": "Sunburst Cooling & Heating Sample App by AZ Botsmith",
+  "short_name": "Sunburst Sample",
+  "description": "Live sample home-screen customer app for Sunburst Cooling & Heating, a fictional Mesa HVAC company. Built by AZ Botsmith.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf6ee",
+  "theme_color": "#0f4c5c",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
