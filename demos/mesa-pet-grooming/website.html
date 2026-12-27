@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mesa Pet Grooming | Dog Grooming in Mesa, AZ</title>
+  <meta name="description" content="Mesa Pet Grooming, Jill Scalzo’s dog grooming shop at 6350 E Main St, Mesa, AZ 85205. Call (480) 359-6359. Full-service grooming, bathing, breed-specific haircuts, and gentle care. Unlisted preview.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1e4d5c">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      font-style: normal;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url("fonts/inter-latin.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Space Grotesk";
+      font-style: normal;
+      font-weight: 500 700;
+      font-display: swap;
+      src: url("fonts/space-grotesk-latin.woff2") format("woff2");
+    }
+  </style>
+  <style>
+    :root {
+      --teal: #1e4d5c;
+      --teal-dark: #14343f;
+      --coral: #e07a5f;
+      --coral-ink: #824737;
+      --sand: #d9822b;
+      --cream: #faf8f5;
+      --ink: #1c2428;
+      --muted: #3e4a50;
+      --line: #e4ddd4;
+      --white: #fff;
+      --focus: #0b57d0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+    }
+    img, svg { max-width: 100%; }
+    a { color: var(--teal); }
+    a:focus-visible, button:focus-visible, .btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -48px;
+      background: var(--teal);
+      color: #fff;
+      padding: 10px 14px;
+      z-index: 20;
+      border-radius: 8px;
+    }
+    .skip:focus { top: 12px; }
+    .preview-banner {
+      background: var(--teal-dark);
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    header.site {
+      background: var(--cream);
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--teal);
+      font-family: "Space Grotesk", Inter, sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+    .brand small {
+      display: block;
+      font-family: Inter, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      color: var(--coral-ink);
+    }
+    nav.links { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+    nav.links a { text-decoration: none; font-weight: 650; color: var(--teal); }
+    nav.links a.btn-call { color: #fff; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 750;
+      border: 2px solid transparent;
+      text-align: center;
+    }
+    .btn-call { background: var(--teal); color: #fff; }
+    .btn-call:hover { background: var(--teal-dark); }
+    .btn-coral { background: var(--coral); color: #1a1d23; }
+    .btn-coral:hover { background: #d56b50; color: #1a1d23; }
+    .btn-ghost { background: transparent; color: var(--teal); border-color: var(--teal); }
+    .hero {
+      padding: 48px 0 36px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(224, 122, 95, 0.18), transparent 36%),
+        linear-gradient(180deg, #fff 0%, var(--cream) 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--coral-ink);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+    h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; line-height: 1.15; color: var(--teal); }
+    h1 { font-size: clamp(2rem, 4vw, 3.3rem); margin: 0 0 14px; }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 12px; }
+    .lede { font-size: 1.12rem; color: var(--muted); max-width: 40rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .hero-card, .card, .info-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(30, 77, 92, 0.06);
+    }
+    .hero-card h2 { font-size: 1.25rem; }
+    .hero-card ul, .hours { list-style: none; padding: 0; margin: 0; }
+    .hero-card li, .hours li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-card li:last-child, .hours li:last-child { border-bottom: 0; }
+    section { padding: 42px 0; }
+    .section-alt { background: #fff; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .trust {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .app-band {
+      background: var(--teal);
+      color: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.4fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .app-band h2, .app-band p { color: #fff; }
+    .app-band p { margin: 0; max-width: 40rem; }
+    .visit {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    footer.site {
+      background: var(--teal-dark);
+      color: #fff;
+      padding: 28px 0;
+      margin-top: 12px;
+    }
+    footer.site a { color: #fff; }
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .note { color: var(--muted); font-size: 0.95rem; }
+    @media (max-width: 860px) {
+      .hero-grid, .cards, .trust, .visit, .app-band { grid-template-columns: 1fr; }
+      .hero { padding-top: 28px; }
+    }
+    @media (max-width: 360px) {
+      .wrap { width: min(1120px, calc(100% - 20px)); }
+      .btn { width: 100%; }
+      h1 { font-size: 1.85rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Mesa Pet Grooming",
+    "description": "Dog grooming shop in Mesa, Arizona, owned by Jill Scalzo. Full-service dog grooming, bathing and brush-outs, breed-specific haircuts, nail trimming, ear cleaning, paw treatments, and teeth cleaning.",
+    "url": "https://mesapetgrooming.com/",
+    "telephone": "+1-480-359-6359",
+    "foundingDate": "2013",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6350 E Main St",
+      "addressLocality": "Mesa",
+      "addressRegion": "AZ",
+      "postalCode": "85205",
+      "addressCountry": "US"
+    },
+    "areaServed": "Mesa, AZ",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "06:30",
+        "closes": "12:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="preview-banner" role="note">Unlisted Preview — hours &amp; service menu to be confirmed with Jill</div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="32" fill="#1e4d5c"/>
+          <g fill="#e07a5f">
+            <ellipse cx="32" cy="40" rx="12" ry="10"/>
+            <circle cx="18" cy="26" r="5.5"/>
+            <circle cx="27" cy="18" r="5.8"/>
+            <circle cx="38" cy="18" r="5.8"/>
+            <circle cx="47" cy="26" r="5.5"/>
+          </g>
+        </svg>
+        <span>Mesa Pet<small>GROOMING</small></span>
+      </a>
+      <nav class="links" aria-label="Page">
+        <a href="#services">Services</a>
+        <a href="#trust">Why Jill</a>
+        <a href="#visit">Visit</a>
+        <a href="./index.html">Rebooking app</a>
+        <a class="btn btn-call" href="tel:+14803596359">Call Now · (480) 359-6359</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Dog grooming · Mesa, Arizona</p>
+          <h1 id="hero-title">Gentle dog grooming on East Main Street</h1>
+          <p class="lede">Mesa Pet Grooming is Jill Scalzo’s neighborhood grooming shop, caring for Mesa dogs since 2013. Call to book a groom, a bath, or a trim.</p>
+          <div class="actions">
+            <a class="btn btn-call" href="tel:+14803596359">Call Now · (480) 359-6359</a>
+            <a class="btn btn-coral" href="./index.html">Save Our One-Tap Rebooking App</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-labelledby="hero-hours">
+          <p class="eyebrow">Visit the shop</p>
+          <h2 id="hero-hours">Hours &amp; location</h2>
+          <ul class="hours">
+            <li><span>Tuesday–Saturday</span><strong>6:30 AM – 12:00 PM</strong></li>
+            <li><span>Monday</span><strong>Closed</strong></li>
+            <li><span>Sunday</span><strong>Closed</strong></li>
+          </ul>
+          <p>6350 E Main St<br>Mesa, AZ 85205<br>Near E Main St &amp; N 64th St</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=6350+E+Main+St%2C+Mesa%2C+AZ+85205" rel="noopener">Open in Google Maps</a></p>
+          <p class="note">Hours to be confirmed with Jill.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section-alt" aria-labelledby="services-title">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">Grooming for the dog in front of us</h2>
+        <p class="lede">A straightforward menu for baths, haircuts, and the small jobs that keep a dog comfortable. The service menu is to be confirmed with Jill.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Full-service dog grooming</h3>
+            <p>A complete groom for dogs who need the full visit, from bath through finish.</p>
+          </article>
+          <article class="card">
+            <h3>Bathing &amp; brush-outs</h3>
+            <p>A bath and brush-out for dogs who need to be clean, fresh, and comfortable.</p>
+          </article>
+          <article class="card">
+            <h3>Breed-specific haircuts</h3>
+            <p>Haircuts shaped for the breed, so the coat looks like the dog it belongs to.</p>
+          </article>
+          <article class="card">
+            <h3>Nail trimming</h3>
+            <p>Nail trims as part of a groom or as the reason for the visit.</p>
+          </article>
+          <article class="card">
+            <h3>Ear cleaning</h3>
+            <p>Ear cleaning to help keep ears tidy and comfortable.</p>
+          </article>
+          <article class="card">
+            <h3>Paw treatments &amp; teeth cleaning</h3>
+            <p>Paw treatments and teeth cleaning, alongside the rest of the grooming visit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <p class="eyebrow">Local reputation</p>
+        <h2 id="trust-title">Why Mesa dog owners trust Jill</h2>
+        <p class="lede">Mesa Pet Grooming has been part of Mesa since 2013. Local dog owners rate the shop 4.9 stars on Yelp, and reviews often mention Jill and Noely by name.</p>
+        <div class="trust">
+          <article class="info-card">
+            <h3>Patient with nervous, senior, and special-needs dogs</h3>
+            <p>Gentle, patient care for dogs who need a calmer hand, including nervous dogs, senior dogs, and dogs with special needs.</p>
+          </article>
+          <article class="info-card">
+            <h3>Natural and organic pet-safe shampoos</h3>
+            <p>Baths use natural and organic pet-safe shampoos.</p>
+          </article>
+          <article class="info-card">
+            <h3>Jill and Noely</h3>
+            <p>The shop is owned by Jill Scalzo. Jill and Noely are the groomers local dog owners mention.</p>
+          </article>
+          <article class="info-card">
+            <h3>Easy to find, easy to call</h3>
+            <p>6350 E Main St, Mesa, AZ 85205, near Main and 64th. One call to (480) 359-6359 reaches the shop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt" aria-labelledby="app-title">
+      <div class="wrap">
+        <div class="app-band">
+          <div>
+            <p class="eyebrow" style="color:#f3c2b4">Home-screen rebooking</p>
+            <h2 id="app-title">Save Our One-Tap Rebooking App</h2>
+            <p>Add Mesa Pet Grooming to the home screen. One tap calls (480) 359-6359, one tap opens directions, and a 6-week grooming reminder helps regulars book the next visit.</p>
+          </div>
+          <a class="btn btn-coral" href="./index.html">Save Our One-Tap Rebooking App</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <p class="eyebrow">Come see us</p>
+        <h2 id="visit-title">Hours, address, and phone</h2>
+        <div class="visit">
+          <article class="info-card">
+            <h3>Shop hours</h3>
+            <ul class="hours">
+              <li><span>Tuesday–Saturday</span><strong>6:30 AM – 12:00 PM</strong></li>
+              <li><span>Monday</span><strong>Closed</strong></li>
+              <li><span>Sunday</span><strong>Closed</strong></li>
+            </ul>
+            <p class="note">Hours to be confirmed with Jill. Directory listings have shown different morning start times.</p>
+          </article>
+          <article class="info-card">
+            <h3>Mesa Pet Grooming</h3>
+            <p>6350 E Main St<br>Mesa, AZ 85205</p>
+            <p>Near E Main St and N 64th St</p>
+            <p><a href="tel:+14803596359">(480) 359-6359</a></p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=6350+E+Main+St%2C+Mesa%2C+AZ+85205" rel="noopener">Get directions on Google Maps</a></p>
+            <div class="actions">
+              <a class="btn btn-call" href="tel:+14803596359">Call Now · (480) 359-6359</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap foot">
+      <p>Mesa Pet Grooming · 6350 E Main St, Mesa, AZ 85205 · <a href="tel:+14803596359">(480) 359-6359</a></p>
+      <p>Unlisted preview by AZ Botsmith · <a href="./index.html">Rebooking app preview</a></p>
+    </div>
+  </footer>
+</body>
+</html>

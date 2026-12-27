@@ -1,0 +1,42 @@
+{
+  "slug": "mesa-pet-grooming",
+  "business_name": "Mesa Pet Grooming",
+  "short_brand": "Mesa Pet Grooming",
+  "short_name": "Mesa Pet Groom",
+  "city": "Mesa",
+  "state": "AZ",
+  "phone": "(480) 359-6359",
+  "email": "",
+  "booking_url": "",
+  "primary_color": "#1E4D5C",
+  "accent_color": "#E07A5F",
+  "background_color": "#FAF8F5",
+  "logo": "sunburst-svg",
+  "logo_line1": "Mesa Pet",
+  "logo_line2": "GROOMING",
+  "services": [
+    "Full-Service Dog Grooming",
+    "Bathing & Brush-Out",
+    "Breed-Specific Haircut",
+    "Nail Trimming",
+    "Ear Cleaning",
+    "Paw Treatment",
+    "Teeth Cleaning"
+  ],
+  "hours": [
+    {
+      "day": "Tuesday–Saturday",
+      "hours": "6:30 AM – 12:00 PM"
+    },
+    {
+      "day": "Monday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Closed"
+    }
+  ],
+  "indexable": false,
+  "note": "Unlisted preview for Jill Scalzo's Mesa Pet Grooming. Hours and service menu to be confirmed with Jill."
+}
