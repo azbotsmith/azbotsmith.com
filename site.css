@@ -242,3 +242,13 @@ html:not(.js) .check-lead { margin-top:1.25rem; }
 .partner-steps { margin:0; padding-left:1.3rem; }
 .partner-steps li { margin:0 0 .8rem; }
 .tier { margin-top:1rem; }
+
+/* Featured Inspector Botsmith scanner, directly under the homepage hero */
+.featured-scanner { padding: 0 0 2.5rem; }
+.featured-scanner-panel { display:grid; gap:1.25rem; align-items:center; background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--ember); border-radius:12px; padding:1.15rem; box-shadow:0 8px 24px rgba(28,26,24,.06); }
+.featured-scanner-panel .site-preview { margin-bottom:0; }
+.featured-scanner-copy h2 { margin:0 0 .6rem; }
+.featured-scanner-copy p:last-child { margin-bottom:0; }
+@media (min-width:48rem) {
+  .featured-scanner-panel { grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr); gap:1.75rem; padding:1.5rem 1.75rem; }
+}
