@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Champion Air Sample App · Live Demo by AZ Botsmith</title>
+  <meta name="description" content="Live sample home-screen customer app for Champion Air, a fictional Mesa HVAC company. Built by AZ Botsmith. No App Store required. Sample data only.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://azbotsmith.com/demos/champion-air/">
+  <meta name="theme-color" content="#1a2d4e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Champion Demo">
+  <meta property="og:title" content="Champion Air Sample App · AZ Botsmith">
+  <meta property="og:description" content="Try a live sample home-screen customer app for a fictional Mesa HVAC company. Built by AZ Botsmith. No App Store required.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azbotsmith.com/demos/champion-air/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to app content</a>
+  <div class="ribbon" role="note">Live Sample App · Built by AZ Botsmith</div>
+
+  <div class="showcase">
+    <div class="stage">
+      <div class="phone" id="phone">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="app">
+          <header class="app-header">
+            <img class="brand-logo" src="logo.png" alt="Champion Air logo, used only in this unaffiliated concept demo" width="118" height="62">
+            <div class="header-meta">
+              <span class="header-kicker">Mesa, AZ</span>
+              <span class="header-sample">Fictional sample company</span>
+            </div>
+          </header>
+
+          <aside class="install" aria-labelledby="install-title">
+            <h2 id="install-title">Add to Home Screen in about 10 seconds</h2>
+            <ol>
+              <li><strong>iPhone:</strong> tap Share, then Add to Home Screen.</li>
+              <li><strong>Android:</strong> tap the menu, then Add to Home screen or Install app.</li>
+            </ol>
+            <p>The Champion icon then sits on the home screen. No App Store, no login.</p>
+          </aside>
+
+          <main class="screens" id="main">
+            <section class="screen" id="panel-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+              <p class="eyebrow">Home</p>
+              <h1>Your comfort, on your phone</h1>
+              <p class="lede">Sample home screen for a Champion Air customer. Champion is a fictional Mesa HVAC company used only for this AZ Botsmith demo. Nothing here reaches a real contractor.</p>
+
+              <div class="btn-row">
+                <a class="btn btn-call" href="tel:+14805550177">Call Office · (480) 555-0177</a>
+              </div>
+              <p class="note">Sample number only. (480) 555-0177 is a placeholder and does not reach a real office.</p>
+
+              <article class="card hours-card" aria-labelledby="hours-title">
+                <p class="eyebrow">Hours</p>
+                <h2 id="hours-title">Office hours</h2>
+                <ul>
+                  <li><span>Monday–Friday</span><strong>7:00 AM–6:00 PM</strong></li>
+                  <li><span>Saturday</span><strong>8:00 AM–2:00 PM</strong></li>
+                  <li><span>Sunday</span><strong>Emergency calls only</strong></li>
+                </ul>
+              </article>
+              <div class="btn-row">
+                <a class="btn btn-navy" href="https://example.com/book" rel="noopener">Book online</a>
+              </div>
+              <p class="note">Office email: <a href="mailto:office@example.com">office@example.com</a></p>
+
+              <div class="btn-row">
+                <button class="btn btn-primary" type="button" data-goto="book" data-issue="tune">Request Service / Tune-Up</button>
+              </div>
+
+              <article class="card hero-card" aria-labelledby="season-title">
+                <p class="eyebrow">Seasonal reminder</p>
+                <h2 id="season-title">Winter heating check</h2>
+                <p>Cooler East Valley nights are a good time to check the heater and the filter before the next cold snap. This reminder is sample data.</p>
+              </article>
+
+              <article class="card" aria-labelledby="filter-title">
+                <div class="filter-top">
+                  <div>
+                    <p class="eyebrow">Seasonal filter reminder</p>
+                    <h2 id="filter-title">Filter life remaining</h2>
+                  </div>
+                  <div class="filter-pct" id="filter-pct" aria-hidden="true">68%</div>
+                </div>
+                <div class="meter" id="filter-meter" role="progressbar" aria-labelledby="filter-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="68" aria-valuetext="68 percent filter life remaining, sample data">
+                  <span id="filter-bar"></span>
+                </div>
+                <ul class="meta-list">
+                  <li><span>Saved filter size</span><strong>16×25×1</strong></li>
+                  <li><span>Last changed</span><strong id="filter-changed">Oct 18, 2026 · sample</strong></li>
+                  <li><span>Status</span><strong id="filter-status">Replace soon · sample</strong></li>
+                </ul>
+                <div class="btn-row">
+                  <button class="btn btn-navy" type="button" id="filter-reset">I Changed My Filter</button>
+                </div>
+                <p class="note" id="filter-live" role="status">Sample tracker. Resetting it only updates this demo on this device.</p>
+              </article>
+            </section>
+
+            <section class="screen" id="panel-book" role="tabpanel" aria-labelledby="tab-book" tabindex="0" hidden>
+              <p class="eyebrow">Service</p>
+              <h1>Request service or a tune-up</h1>
+              <p class="lede">Sample request form. Nothing is sent to a contractor, and no technician is scheduled.</p>
+
+              <form id="book-form" class="card" novalidate>
+                <fieldset>
+                  <legend>What do you need?</legend>
+                  <div class="choices">
+                    <label class="choice"><input type="radio" name="issue" value="AC Not Cooling"> AC Not Cooling</label>
+                    <label class="choice"><input type="radio" name="issue" value="Seasonal Tune-Up"> Seasonal Tune-Up</label>
+                    <label class="choice"><input type="radio" name="issue" value="Heating Check"> Heating Check</label>
+                    <label class="choice"><input type="radio" name="issue" value="New System Estimate"> New System Estimate</label>
+                  </div>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Preferred arrival window</legend>
+                  <div class="choices">
+                    <label class="choice"><input type="radio" name="window" value="Morning · 8–11 AM"> Morning · 8–11 AM</label>
+                    <label class="choice"><input type="radio" name="window" value="Midday · 11 AM–2 PM"> Midday · 11 AM–2 PM</label>
+                    <label class="choice"><input type="radio" name="window" value="Afternoon · 2–5 PM"> Afternoon · 2–5 PM</label>
+                  </div>
+                </fieldset>
+
+                <div class="field">
+                  <label for="book-name">Name on the sample request</label>
+                  <input id="book-name" name="name" type="text" autocomplete="name" value="Sample Homeowner — Mesa, AZ">
+                </div>
+
+                <p class="error" id="book-error" role="alert" hidden></p>
+                <div class="btn-row">
+                  <button class="btn btn-primary" type="submit">Send sample request</button>
+                </div>
+                <p class="note">Example only. Submitting shows a confirmation on this screen and does not contact anyone.</p>
+              </form>
+
+              <div class="confirm" id="book-confirm" hidden tabindex="-1">
+                <p class="eyebrow">Sample confirmation</p>
+                <h2>Request saved in this demo</h2>
+                <p>No service call was sent. This is only a preview of what a homeowner would see after requesting a visit.</p>
+                <dl>
+                  <div><dt>Service</dt><dd id="confirm-issue"></dd></div>
+                  <div><dt>Arrival window</dt><dd id="confirm-window"></dd></div>
+                  <div><dt>Homeowner</dt><dd id="confirm-name"></dd></div>
+                  <div><dt>Reference</dt><dd>SAMPLE-NOT-SENT</dd></div>
+                </dl>
+                <div class="btn-row">
+                  <button class="btn btn-ghost" type="button" id="book-again">Start another sample request</button>
+                </div>
+              </div>
+            </section>
+
+            <section class="screen" id="panel-remind" role="tabpanel" aria-labelledby="tab-remind" tabindex="0" hidden>
+              <p class="eyebrow">Reminders</p>
+              <h1>Seasonal filter &amp; maintenance</h1>
+              <p class="lede">Sample reminders a homeowner could keep on the phone between visits. Dates are examples.</p>
+
+              <article class="card" aria-labelledby="rem-filter">
+                <p class="eyebrow">Filter</p>
+                <h2 id="rem-filter">Change the air filter</h2>
+                <ul class="meta-list">
+                  <li><span>Sample due</span><strong>January 2027</strong></li>
+                  <li><span>Saved size</span><strong>16×25×1</strong></li>
+                </ul>
+                <p class="note">A simple reminder so the filter size is on the phone, not lost in a drawer.</p>
+              </article>
+
+              <article class="card" aria-labelledby="rem-heat">
+                <p class="eyebrow">Heating</p>
+                <h2 id="rem-heat">Winter heating check</h2>
+                <ul class="meta-list">
+                  <li><span>Sample reminder</span><strong>January 2027</strong></li>
+                  <li><span>Visit type</span><strong>Heating tune-up</strong></li>
+                </ul>
+                <div class="btn-row">
+                  <button class="btn btn-navy" type="button" data-goto="book" data-issue="heat">Request the heating check</button>
+                </div>
+              </article>
+
+              <article class="card" aria-labelledby="rem-cool">
+                <p class="eyebrow">Cooling</p>
+                <h2 id="rem-cool">Spring cooling tune-up</h2>
+                <ul class="meta-list">
+                  <li><span>Sample reminder</span><strong>March 2027</strong></li>
+                  <li><span>Visit type</span><strong>Cooling tune-up</strong></li>
+                </ul>
+                <div class="btn-row">
+                  <button class="btn btn-primary" type="button" data-goto="book" data-issue="tune">Request the spring tune-up</button>
+                </div>
+              </article>
+            </section>
+          </main>
+
+          <nav class="bottom-nav" role="tablist" aria-label="App sections">
+            <button class="tab" type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></svg>
+              Home
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-book" aria-controls="panel-book" aria-selected="false" tabindex="-1" data-tab="book">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+              Service
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-remind" aria-controls="panel-remind" aria-selected="false" tabindex="-1" data-tab="remind">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+              Reminders
+            </button>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <aside class="pitch" aria-labelledby="pitch-title">
+      <div class="pitch-brand">
+        <span class="botsmith">AZ BOTSMITH · MESA, AZ</span>
+        <span class="chip chip-gold">Live sample app</span>
+      </div>
+      <h1 id="pitch-title">Your logo on every customer’s home screen</h1>
+      <p class="sub">This is a live sample customer app for Champion Air, a fictional Mesa HVAC company. A shop’s own customers can add the branded app to their phone home screen from a QR card. No App Store required.</p>
+
+      <div class="points">
+        <article>
+          <h2>One tap to the office</h2>
+          <p>Call Office is a large labeled button. In a real shop app it dials that company’s own number.</p>
+        </article>
+        <article>
+          <h2>Request service</h2>
+          <p>A homeowner can ask for service or a seasonal tune-up without hunting through a website.</p>
+        </article>
+        <article>
+          <h2>Reminders that bring them back</h2>
+          <p>Filter and seasonal maintenance reminders keep the company’s name on the home screen between visits.</p>
+        </article>
+        <article>
+          <h2>Built by AZ Botsmith</h2>
+          <p>This sample is clearly marked as a demo. It is not a real contractor, and sample requests are not sent anywhere.</p>
+        </article>
+      </div>
+
+      <p class="pitch-foot">Live Sample App · Built by AZ Botsmith · Mesa, AZ. Champion Air is fictional. <a href="https://azbotsmith.com/">Back to azbotsmith.com</a></p>
+    </aside>
+  </div>
+
+  <footer class="backbar">
+    <p>Live Sample App · Built by AZ Botsmith</p>
+    <a href="https://azbotsmith.com/">Back to azbotsmith.com</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

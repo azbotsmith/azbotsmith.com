@@ -768,3 +768,10 @@ legend {
   .points article { background: #0f4c5c; }
   .points h2 { color: #ffd9a8; }
 }
+
+
+/* Config-driven extras: hours and optional booking/email links. */
+.hours-card { margin-top: 12px; }
+.hours-card ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.hours-card li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.hours-card li:last-child { border-bottom: 0; }

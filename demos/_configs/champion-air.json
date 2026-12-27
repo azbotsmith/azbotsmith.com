@@ -1,0 +1,39 @@
+{
+  "slug": "champion-air",
+  "business_name": "Champion Air",
+  "short_brand": "Champion",
+  "short_name": "Champion Demo",
+  "city": "Mesa",
+  "state": "AZ",
+  "phone": "(480) 555-0177",
+  "email": "office@example.com",
+  "show_email": true,
+  "booking_url": "https://example.com/book",
+  "primary_color": "#1a2d4e",
+  "accent_color": "#efab00",
+  "background_color": "#f4f6f9",
+  "logo": "demos/champion-air/logo.png",
+  "logo_alt": "Champion Air logo, used only in this unaffiliated concept demo",
+  "services": [
+    "AC Not Cooling",
+    "Seasonal Tune-Up",
+    "Heating Check",
+    "New System Estimate"
+  ],
+  "hours": [
+    {
+      "day": "Monday–Friday",
+      "hours": "7:00 AM–6:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "8:00 AM–2:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Emergency calls only"
+    }
+  ],
+  "indexable": false,
+  "note": "Example second config. Output goes to demos/_generated/champion-air so the existing Champion Air concept demo is not overwritten. Phone and email are placeholders."
+}

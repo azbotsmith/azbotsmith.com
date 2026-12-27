@@ -1,0 +1,30 @@
+{
+  "slug": "sunburst",
+  "business_name": "Sunburst Cooling & Heating",
+  "short_brand": "Sunburst",
+  "short_name": "Sunburst Sample",
+  "city": "Mesa",
+  "state": "AZ",
+  "phone": "(480) 555-0142",
+  "email": "",
+  "booking_url": "",
+  "primary_color": "#0f4c5c",
+  "primary_dark": "#0a333d",
+  "primary_mid": "#1a6a7c",
+  "accent_color": "#e8741c",
+  "accent_dark": "#c45c12",
+  "accent_light": "#ffb066",
+  "accent_text": "#7a2e0d",
+  "background_color": "#fbf6ee",
+  "logo": "sunburst-svg",
+  "logo_line1": "Sunburst",
+  "logo_line2": "COOLING & HEATING",
+  "services": [
+    "AC Not Cooling",
+    "Seasonal Tune-Up",
+    "Heating Check",
+    "New System Estimate"
+  ],
+  "hours": [],
+  "indexable": true
+}
